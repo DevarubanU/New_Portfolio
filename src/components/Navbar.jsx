@@ -28,7 +28,7 @@ function Navbar({ dark, setDark }) {
   return (
     <header className="navbar">
       <a className="brand" href="#home" onClick={() => setOpen(false)}>
-        MyPortfolio
+        Devaruban's Portfolio
       </a>
       <button
         className="icon-button menu-button"
